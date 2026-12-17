@@ -1,4 +1,4 @@
-baseURL = "https://wuwenjunpr.site/"
+baseURL = "https://cs11b137.github.io/"
 languageCode = "zh-cn"
 defaultContentLanguage = "zh-cn"
 defaultContentLanguageInSubdir = false
@@ -267,4 +267,4 @@ publishDir = "docs"
     Codeberg = ""
     Email = "wuwenzen@outlook.com"
     Phone = ""
-    RSS = "https://wuwenjunpr.site/index.xml"
+    RSS = "https://cs11b137.github.io/index.xml"
